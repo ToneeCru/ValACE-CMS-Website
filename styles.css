@@ -1,0 +1,4315 @@
+@font-face{
+	font-family: Khula;
+	src: url(fonts/Khula-Regular.ttf);
+}
+@font-face{
+	font-family: Khula_Bold;
+	src: url(fonts/Khula-Bold.ttf);
+}
+@font-face{
+	font-family: Khula_ExtraBold;
+	src: url(fonts/Khula-ExtraBold.ttf);
+}
+@font-face{
+	font-family: Khula_SemiBold;
+	src: url(fonts/Khula-SemiBold.ttf);
+}
+@font-face{
+	font-family: Kulim_Park;
+	src: url(fonts/KulimPark-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Kulim Park';
+    src: url(fonts/KulimPark-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Khula';
+    src: url(fonts/Khula-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Khula-bold';
+    src: url(fonts/Khula-Bold.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Khula-extrabold';
+    src: url(fonts/Khula-ExtraBold.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Khula-semi-bold';
+    src: url(fonts/Khula-SemiBold.ttf) format('truetype');
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+.navbar_top {
+    height: 30px;
+    background: #00104A;
+    color: #FFFFFF;
+    font-family: Khula;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+.navbar_top div {
+    display: flex;
+    align-items: center;
+}
+.navbar_top div p{
+    margin: 5px;
+}
+.navbar_top i {
+    color: #FFFFFF;
+    font-size: 12px;
+    margin: 5px;
+}
+.navbar_bottom {
+    height: 60px;
+    background: #FFFFFF80;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5% 0 2%;
+}
+.navbar_bottom img {
+    width: 90px;
+}
+.navbar_bottom ul {
+    display: flex;
+    align-items: center;
+}
+.navbar_bottom ul li {
+    font-family: Khula_Bold;
+    font-size: 15px;
+    list-style: none;
+    margin: 0 10px;
+}
+.navbar_bottom ul li a {
+    text-decoration: none;
+    color: #00104AB3;
+    transition: color 0.3s ease-in-out;
+}
+.navbar_bottom ul li a:hover{
+    color: #00104A;
+}
+
+/* footer */
+.footer_logo {
+    width: 100px;
+    margin: auto;
+    padding: 50px 0 25px 0;
+}
+.footer_logo img {
+    width: 100px;
+}
+.footer_socials {
+    display: flex;
+    justify-content: space-between;
+}
+.footer_top {
+    display: flex;
+    justify-content: center;
+}
+.footer_top i {
+    color: #00104A;
+}
+.footer_top h3 {
+    font-family: Khula_Bold;
+    color: #00104A;
+    line-height: 1;
+}
+.footer_top p {
+    font-family: Kulim_Park;
+    font-size: 15px;
+    color: #00104A;
+}
+.footer_top span {
+    font-family: Khula_Bold;
+}
+.footer_col {
+    padding: 0 0 25px 75px;
+    margin: 10px;
+}
+.footer_bottom {
+    width: 100%;
+    background-color: #00104A;
+    color: #FFFFFF;
+    text-align: center;
+    font-family: Khula;
+    font-size: 15px;
+    padding: 10px;
+}
+
+/* to top */
+#to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    background-color: #00104A;
+    color: #ffffff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+    transform: scale(0);
+    transition: bottom 200ms, transform 200ms;
+}
+
+#to-top:hover {
+    background-color: #00104A;
+    color: #ffffff;
+    bottom:120px
+}
+
+#to-top.show {
+    transform: scale(1);
+}
+
+/* Home Section */
+.landing_page {
+    background-image: url(images/home_page_bg.png);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.home1 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.home1 h1 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 100px;
+    color: #00104A;
+    line-height: 1.2;
+    text-align: right;
+    margin-right: 100px;
+    font-weight: 800px;
+}
+
+.home1 h3 {
+    font-family: 'Khula', sans-serif;
+    font-size: 40px;
+    color: #00104A;
+    text-align: right;
+    margin-right: 100px;
+}
+
+.home2 {
+    background: #ffffff center center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.home2 h2 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 80px;
+    color: #00104A;
+    line-height: 0.7;
+    text-align: center;
+    font-weight: 800px;
+    padding: 100px 0 0;
+}
+
+.home2 p {
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 20px;
+    color: #00104A;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.calendar-grid {
+    margin: 40px 350px 0 350px;
+    display: grid;
+    grid-template-columns: repeat(4, 290px);
+    grid-template-rows: repeat(4, 290px);
+    gap: 5px;
+    padding: 0 20px 20px;
+}
+  
+.calendar-grid img {
+    width: 100%;
+}
+
+.home3 {
+    background: url(images/awards.png) center center;
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.home4 {
+    background: url(images/Ako_ay_Valenzuelano_Program\ 1.png)no-repeat center top;
+    background-size: cover;
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 0 100px;
+}
+
+.home4 .home4-btn {
+    background-color: #ffffff;
+    color: #00104A;
+    font-family: Khula_SemiBold;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px 60px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.home4 .home4-btn:hover {
+    background-color: #f2f7f8;
+    color: #000000;
+}
+
+.home5 {
+    background: url(images/topcnotchers.png) center center;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.home5 h2 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 55px;
+    color: #ffffff;
+    line-height: 1.2;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-weight: 800px;
+}
+
+.home5 p {
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.home5-btn {
+    margin-top: 20px;
+    background-color: #ffffff;
+    font-size: 20px;
+    padding: 10px 60px;
+    text-align: center;
+    justify-self: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.home5 a p{
+    color: #00104A;
+    font-family: Khula_SemiBold;
+}
+
+.home5-btn:hover {
+    background-color: #f2f7f8;
+    color: #000000;
+}
+
+.home6 {
+    background: url(images/home6-image.png) no-repeat center center;
+    background-size: cover;
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.home6 .home6-btn {
+    background-color: #ffffff;
+    color: #00104A;
+    font-family: Khula_SemiBold;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px 60px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.home6 h3 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 50px;
+    text-align: center;
+    display: flex;
+    color: #ffffff;
+    background-color: #00104A;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.home7 {
+    background: url(images/opac-coverphoto.png) no-repeat center center;
+    background-size: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.home7 .home7-btn {
+    background-color: #ffffff;
+    color: #00104A;
+    font-family: 'Khula-semi-bold';
+    font-size: 20px;
+    text-align: center;
+    padding: 10px 100px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+    margin-right: 550px;
+    margin-bottom: 75px;
+}
+
+.home7 .home7-btn:hover {
+    background-color: #f2f7f8;
+    color: #000000;
+}
+
+.home8 {
+    background: url(images/bg.jpg) no-repeat center center;
+    opacity: 0.8;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.demoreel {
+    width: 905px !important;
+    height: 510px !important;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #00104A;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-family: 'Khula', sans-serif;
+    padding-top: 30px;
+}
+
+.controls button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.controls select {
+    border: 1px solid #00104A;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: 'Khula', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#monthSelect, #yearSelect, #btn-calendar {
+    font-family: 'Khula', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    margin: 0 auto 20px auto;
+}
+
+.calendar div {
+    border: 1px solid #00104A;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #ffffff;
+    font-family: 'Kulim Park', sans-serif;
+}
+
+.calendar div:hover {
+    background-color: #F2F7F8;
+}
+
+.calendar .header {
+    background: #00104A;
+    cursor: default;
+    color: #F2F7F8;
+    font-family: 'Khula-semi-bold';
+}
+
+.calendar .header:hover {
+    background: #00104A;
+}
+
+.calendar .today {
+    background-color: #4CAF50;
+    color: #ffffff
+}
+
+.calendar .today:hover {
+    background-color: #4CAF50;
+}
+
+.calendar .selected {
+    background-color: #B9312C;
+    color: #ffffff;
+}
+
+.calendar .selected:hover {
+    background-color: #B9312C;
+}
+
+.calendar .dimmed {
+    color: #00104A;
+    background-color: #f5f5f5;
+    cursor: default;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-family: 'khula', sans-serif;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+}
+
+#eventTableContainer {
+    max-height: 250px;
+    overflow-y: auto;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#selectedDateLabel {
+    font-family: 'Khula', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-self: center;
+}
+
+.back-btn {
+    background-color: #00104A;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.back-btn h3 {
+    text-align: center;
+    padding: 10px 70px;
+}
+
+.back-btn h3 a {
+    font-family: 'Khula', sans-serif;
+    font-size: 31.25px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Ako Ay Valenzuelano */
+.cover-photo {
+    background: url(images/10_BATAYAN_NG_VALENZUELA.png) no-repeat center center;
+    background-size: cover;
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ako-ay-valenzuelano {
+    background: #ffffff;
+    height: 40vh;
+}
+
+.ako-ay-valenzuelano h1 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 62.5px;
+    color: #00104A;
+    line-height: 1;
+    text-align: center;
+    font-weight: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.ako-ay-valenzuelano p {
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 20px;
+    color: #00104A;
+    text-align: center;
+    line-height: 1.4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 300px;
+}
+
+.akav-accordion {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+  
+.akav-item {
+    border-top: 1px solid #ccc;
+}
+  
+.akav-header {
+    padding: 15px 70px;
+    background-color: #F2F7F8;
+    color: #00104A;
+    cursor: pointer;
+    font-family: Khula, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.akav-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+    background: #ffffff;
+    padding: 0 15px;
+}
+
+.akav-content h3 {
+    display: flex;
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 32px;
+    color: #00104A;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    justify-content: center;
+}
+
+.akav-content .sub-header {
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 27px;
+    color: #00104A;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.akav-content .sub-header .sub-header-highlight {
+    font-weight: bold;
+}
+
+.akav-content img {
+    display: flex;
+    justify-self: center;
+}
+
+.akav-title-highlight {
+    color: #B9312C;
+}
+  
+.akav-item.open .akav-content {
+    max-height: 1000px; /* adjust as needed */
+    padding: 15px;
+}
+  
+.akav-icon {
+    transition: transform 0.3s;
+}
+  
+.akav-item.open .akav-icon {
+    transform: rotate(180deg);
+}
+
+.sub-item1 {
+    height: 100vh;
+    display: flex;
+    background-color: #F2F7F8;
+}
+
+.sub-item-image1 img{
+    width: 950px;
+}
+
+.sub-item-image2 img {
+    width: 950px;
+    display: flex;
+    justify-content: end;
+}
+
+#sub-item-image6 {
+    height: 1000px;
+}
+
+.sub-item-statement1 {
+    justify-content: center;
+    align-self: center;
+    padding: 5px 25px;
+    width: 775px;
+}
+
+.sub-item-statement1 h3 {
+    text-align: left;
+    justify-self: start;
+}
+
+.sub-item-statement1 p {
+    font-family: 'Kulim Park', sans-serif;
+    justify-self: start;
+    text-align: left;
+    line-height: 40px;
+    font-size: 25px;
+    color: #00104A;
+    margin-bottom: 30px;
+}
+
+.sub-item-statement2 p {
+    font-family: 'Kulim Park', sans-serif;
+    justify-self: start;
+    text-align: left;
+    line-height: 40px;
+    font-size: 25px;
+    color: #00104A;
+    margin-bottom: 30px;
+}
+
+.sub-item-statement1 a {
+    font-family: 'Khula', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #00104A;
+    text-decoration: underline;
+}
+
+.sub-item-statement2 a {
+    font-family: 'Khula', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-self: end;
+    color: #00104A;
+    text-decoration: underline;
+}
+
+.sub-item2 {
+    height: 100vh;
+    display: flex;
+    background-color: #ffffff;
+}
+
+.sub-item2 .sub-item-statement2 {
+    justify-content: end;
+    align-self: center;
+    margin: 0 0 0 100px;
+}
+
+.sub-item-statement2 p {
+    text-align: right;
+    justify-self: end;
+}
+
+.sub-item-statement2 h3 {
+    text-align: right;
+    justify-self: end;
+}
+
+/* Facilities */
+.facilities_header {
+    background-image: url(images/facilities_bg.png);
+    background-size: cover;
+    height: 250px;
+    text-align: center;
+}
+.facilities_header h3{
+    font-family: Khula_ExtraBold;
+    font-size: 62px;
+    color: #FFFFFF;
+    padding-top: 125px;
+}
+.directory_container {
+    min-height: 1000px;
+    height: auto;
+    background-image: url(images/valace_bg.png);
+    background-size: cover;
+    background-position: center;
+}
+.directory_container h3 {
+    text-align: center;
+    font-size: 50px;
+    font-family: Khula_Bold;
+    color: #00104A;
+    padding-top: 50px;
+}
+.directory_container p {
+    text-align: center;
+    font-size: 20px;
+    font-family: Khula_Bold;
+    color: #00104A;
+    padding-bottom: 50px;
+}
+a {
+    text-decoration: none;
+}
+.directory_container_cards_parent {
+    padding: 0 4%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.directory_container_cards {
+    background-color: #FFFFFF;
+    background-image: url(images/directory_cards_bg.png);
+    background-size: cover;
+    background-position: center;
+    width: 290px;
+    height: 250px;
+    margin: 40px 35px;
+    border-radius: 25px;
+    text-align: center;
+}
+.directory_container_cards img {
+    margin: 20px;
+}
+.directory_container_cards p {
+    font-size: 20px;
+    color: #00104A80;
+    font-family: Khula;
+}
+.directory_container_cards p span {
+    font-size: 20px;
+    color: #00104A;
+    font-family: Khula_Bold;
+}
+
+/* Floor Directory */
+.side_bar {
+    position: fixed;
+    height: 100vh;
+    width: 110px;
+    background-color: #00104A80;
+    color: #FFFFFF;
+    font-family: Kulim_Park;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.side_bar p {
+    padding-top: 30px;
+    color: #FFFFFF;
+}
+.buttons {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.button_outline {
+    width: 40px;
+    height: 40px;
+    background-color: #FFFFFF;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.button_inner {
+    color: #FFFFFF;
+    width: 30px;
+    height: 30px;
+    background-color: #00104AB3;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.floor_directory_content {
+    margin-left: 115px;
+}
+.floors {
+    height: 125dvh;
+    display: flex;
+    justify-content: space-between;
+}
+.floor_directory_col1 {
+    flex-basis: 35%;
+    text-align: center;
+}
+.floor_directory_col1 p {
+    padding-top: 30px;
+    font-family: Khula;
+    font-size: 32px;
+    color: #00104A;
+    line-height: 1;
+}
+.floor_directory_col1 p span{
+    font-size: 160px;
+    font-family: Khula_Bold;
+    text-shadow: 6px 6px 0px #00104A80;
+    vertical-align: text-top;
+}
+.floor_directory_col2 {
+    flex-basis: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+.floor_directory_col2 img {
+    width: 80%;
+}
+.accordion {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.accordion_container{
+    width: 80%;
+    margin-bottom: 5px;
+    overflow: hidden;
+}
+.accordion_content img {
+    width: 100%;
+}
+.accordion_label {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00104A1A;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    outline: none;
+    color: #00104A;
+}
+.accordion_label_exit {
+    background-color: #E109094D;
+}
+.accordion_content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;  
+}
+
+/* Programs & Services */
+.programs_and_services_container {
+    min-height: 1000px;
+    height: auto;
+    background-image: url(images/valace_bg.png);
+    background-size: cover;
+    background-position: center;
+}
+.programs_and_services_header {
+    padding: 110px 20% 0 20%;
+    text-align: center;
+}
+.programs_and_services_header h3 {
+    font-family: Khula_ExtraBold;
+    font-size: 62px;
+    color: #00104A;
+}
+.programs_and_services_header p {
+    font-family: Khula;
+    font-size: 15px;
+    color: #00104A;
+}
+.programs_horizontal_scroll {
+    display: flex;
+}
+.programs_parent_container {
+    margin-top: 20px;
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+.programs_parent_container::-webkit-scrollbar {
+    display: none;
+}
+.programs_container {
+    margin: 20px;
+    min-width: 18%;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
+.programs_container img {
+    width: 100%;
+    border-radius: 15px;
+}
+.programs_container p {
+    font-size: 20px;
+    font-family: Kulim_Park;
+    color: #00104A;
+}
+.programs_container .program_title{
+    padding: 15px;
+    font-size: 24px;
+    font-family: Khula_Bold;
+    line-height: 1;
+    color: #00104A;
+}
+.scroll-btn {
+    font-size: 50px;
+    height: 350px;
+    color: #00104A;
+    background: none;
+    border: none;  
+    padding: 10px
+}
+.programs_container:hover {
+    transform: scale(1.05);
+}
+
+/* Programs & Services inner pages */
+.main_page {
+    height: 950px;
+    background-image: url(images/valace_bg.png);
+    background-size: cover;
+    background-position: center;
+}
+.programs_back_button {
+    width: 100%;
+    padding: 120px 0 50px 60px;
+}
+.programs_back_button a h1 {
+    color: #00104A;
+    font-size: 35px;
+    font-family: Khula;
+}
+.programs_page_content {
+    display: flex;
+}
+.page_col_1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 50%;
+}
+.page_col_1 img {
+    max-width: 700px;
+    width: 70%;
+    border-radius: 20px;
+}
+.page_col_2 {
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.page_col_2 h2 {
+    font-size: 35px;
+    font-family: Khula_ExtraBold;
+    color: #00104A80;
+    line-height: 1;
+}
+.page_col_2 h1 {
+    font-size: 50px;
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+    line-height: 1;
+}
+.bullet {
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 15px;
+    height: 15px;
+    background-color: #00104A;
+    border-radius: 100px;
+}
+.inner_bullet {
+    height: 10px;
+    width: 10px;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+}
+.programs_bullet {
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease-in-out;
+}
+.programs_bullet:hover {
+    transform: scale(1.1);
+    .bullet {
+        background-color: #FFFFFF;
+    }
+    .inner_bullet {
+        background-color: #00104A;
+    }
+}
+.programs_bullet p {
+    font-size: 24px;
+    font-family: Kulim_Park;
+    color: #00104AB3;
+}
+
+/* type 1 paging */
+.page_type1 {
+    display: flex;
+    height: 800px;
+    background-color: #FFFFFF;
+}
+.type1_left_col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 50%;
+}
+.type1_left_col img {
+    max-width: 700px;
+    width: 70%;
+    border-radius: 20px;
+}
+.type1_right_col {
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 10%;
+}
+.type1_right_col h3 {
+    font-family: Khula_ExtraBold;
+    font-size: 35px;
+    color: #00104A;
+    padding-bottom: 20px;
+}
+.type1_right_col p {
+    font-size: 20px;
+    font-family: Kulim_Park;
+    line-height: 1.6;
+    color: #00104A;
+}
+.type1_right_col p  span {
+    font-family: Khula_Bold;
+}
+
+/* type 2 paging */
+.page_type2 {
+    display: flex;
+    height: 800px;
+    background-color: #F2F7F8;
+}
+.type2_right_col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 50%;
+}
+.type2_right_col img {
+    max-width: 700px;
+    width: 70%;
+    border-radius: 20px;
+}
+.type2_left_col {
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+}
+.type2_left_col h3 {
+    font-family: Khula_ExtraBold;
+    font-size: 35px;
+    color: #00104A;
+    padding-bottom: 20px;
+}
+.type2_left_col p {
+    font-size: 20px;
+    font-family: Kulim_Park;
+    line-height: 1.6;
+    color: #00104A;
+}
+.type2_left_col p  span {
+    font-family: Khula_Bold;
+}
+
+/* sister cities */
+.sister_cities_header {
+    background-image: url(images/sister_cities_bg.png);
+    background-size: cover;
+    height: 350px;
+    text-align: center;
+}
+.sister_cities_header h3{
+    font-family: Khula_ExtraBold;
+    font-size: 62px;
+    color: #00104A;
+    line-height: 1;
+}
+.sister_cities_header .sister_cities_header_content {
+    padding: 0 15% 0 15%;
+    font-family: Khula_Bold;
+    font-size: 20px;
+    color: #00104A;
+}
+
+.sister_cities_back_button {
+    width: 100%;
+    padding: 120px 0 0 60px;
+    text-align: left;
+}
+.sister_cities_back_button a h1 {
+    color: #00104A;
+    font-size: 35px;
+    font-family: Khula;
+}
+.sister_cities_container {
+    min-height: 1000px;
+    height: auto;
+    background-image: url(images/valace_bg.png);
+    background-size: cover;
+    background-position: center;
+    padding-top: 50px;
+}
+.sister_cities_container_cards_parent {
+    padding: 0 4%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.sister_cities_cards {
+    text-align: center;
+    width: 230px;
+    margin: 40px 35px;
+    font-family: Khula_Bold;
+    font-size: 20px;
+    color: #00104A;
+}
+.sister_cities_logos {
+    width: 220px;
+    height: 220px;
+    border-radius: 100%;
+    box-shadow: 4px 6px 10px 0px #00104A;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.sister_cities_logos img {
+    width: 100%;
+}
+.pagination_buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.pagination_buttons .inactive_pagination_button {
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00104A80;
+    color: #FFFFFF;
+    transition: 0.3s ease-in-out;
+}
+.pagination_buttons button:hover {
+    transform: scale(1.3);
+}
+#active_pagination_button {
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00104A;
+    color: #FFFFFF;
+    transition: 0.3s ease-in-out;
+}
+
+/* About Us Section */
+.about1 {
+    background: url(images/about-us-bg1.png) no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}   
+
+.about1 h2 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 80px;
+    color: #00104A;
+    line-height: 0.7;
+    text-align: center;
+    font-weight: 800px;
+    padding-top: 100px;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    padding: 50px 0 ;
+    font-family: 'Kulim Park';
+    color:#00104A;
+}
+  
+.map {
+    flex: 1 1 400px;
+    position: relative;
+    box-shadow: #353535 0px 0px 20px;
+}
+  
+.info {
+    flex: 1 1 400px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.info h3 {
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 25px;
+    color: #00104AB3;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.info .highlight-about1 {
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 20px;
+    color: #00104A;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.closed {
+    color: #E10909;
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 20px;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    font-family: 'Kulim Park', sans-serif;
+    color: #00104A;
+}
+  
+.contact-left, .contact-right {
+    flex: 1;
+}
+  
+.contact-left ul {
+    list-style: none;
+    padding: 0;
+}
+  
+.contact-left li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    
+}
+  
+.contact-left i, .contact-right i {
+    margin-right: 10px;
+    color: #001046;
+}
+
+.contact-right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-right li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.about-us-container {
+    width: 100%;
+    max-width: 100%;
+}
+
+.about-us-header {
+    background-color: #F2F7F8;
+    color: #00104A;
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 25px;
+    padding: 10px 100px;
+    cursor:pointer;
+}
+
+.about-us-content ul{
+    padding: 10px 20px;
+}
+
+.about-us-content {
+    padding: 20px 175px 20px;
+    font-family: 'Kulim Park', sans-serif;
+    font-size: 20px;
+    color: #00104A;
+    background-color: #ffffff;
+}
+
+.about-us-header {
+    background-color: #F2F7F8;
+    color: #00104A;
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 25px;
+    padding: 10px 100px;
+    cursor: default;
+}
+
+.about-us-items {
+    margin-bottom: 25px;
+}
+
+.team {
+    background: url(images/meet-the-team.png) no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.team .team-header h3{
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 50px;
+    color: #00104AB9;
+    line-height: 1.2;
+    margin-bottom: 5px;
+    padding: 100px 0 0;
+    text-align: center;
+}
+
+.team .team-header h2 {
+    font-family: 'Khula-extrabold', sans-serif;
+    font-size: 80px;
+    color: #00104A;
+    line-height: 0.7;
+    text-align: center;
+    font-weight: 800px;
+    text-align: center;
+}
+
+.team .team-header img {
+    width: 1080px;
+    height: 650px;
+    display: flex;
+    justify-self: center;
+    border-radius: 5px;
+    box-shadow: #353535 0px 0px 20px;
+    transition: 0.3s transform;
+}
+
+.team .team-header img:hover {
+    transform: scale(1.01);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* dashboard dulo muna ito */
+.dashboard_login_container {
+    height: 900px;
+    background-image: url(images/valace_bg.png);
+}
+/*
+.login_parent_container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login_form {
+    height: 500px;
+    width: 400px;
+    background-color: #FFFFFF;
+    box-shadow: 2px 4px 10px 0px #000000;
+    border-radius: 20px;
+}
+.login_logo img {
+    width: 100px;
+}
+
+*/
+.login_parent_container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Kulim_Park', sans-serif;
+}
+.login-container {
+    padding: 50px;
+    height: 500px;
+    width: 400px;
+    background-color: #FFFFFF;
+    box-shadow: 2px 4px 10px 0px #000000;
+    border-radius: 20px;
+}
+.login-container img {
+    width: 150px;
+    display: block;
+    margin: auto;
+}
+.login-container h3 {
+    font-family: 'Khula-semi-bold', sans-serif;
+    color: #00104A;
+    font-size: 20px;
+    text-align: center;
+}
+.login-container h4 {
+    font-family: 'Khula-semi-bold', sans-serif;
+    color: #00104A;
+    font-size: 15px;
+    text-align: center;
+}
+.login-container form {
+    text-align: center;
+}
+.login-container input {
+    width: 300px;
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 30px;
+    background-color: #F2F7F8;
+    border: 1px solid #7c7d7d;
+}
+.login-container button {
+    width: 100px;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    background-color:#00104A;
+    color: #FFFFFF;
+}
+.login {
+    margin: 25px;
+}
+
+
+
+/* Hide hamburger by default */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #00104A;
+    transition: 0.3s;
+}
+
+.dashboard-container {
+  display: flex;
+  height: 100vh; /* full screen height */
+}
+
+.sidebar {
+    padding-top: 100px;
+    width: 350px;
+    height: 100vh;
+    background-color: #001B5E;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.user-info {
+    text-align: center;
+    padding: 20px;
+}
+
+.user-info #account-profilepic {
+    width: 120px;
+    height: 120px;
+    border-radius: 100%;
+}
+
+.user-info #account-name {
+    margin-top: 10px;
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 20px;
+}
+
+.user-info #account-identity {
+    font-size: 20px;
+    font-family: 'Khula-light', sans-serif;
+    color: #c0c0c0;
+}
+
+.nav-menu {
+    padding-left: 0;
+}
+
+.nav-menu a {
+    font-family: 'Khula-light', sans-serif;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    border-top: 1px solid #003c8f;
+    transition: .2s ease-in-out;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background-color: #3a4a6a;
+}
+
+.logout {
+    padding: 15px 20px;
+    border-top: 1.5px solid #ffffff;
+    cursor: pointer;
+    font-family: 'Khula-light', sans-serif;
+    font-size: 20px;
+}
+.logout button {
+    color: #ffffff;
+    background: none;
+    border: none;
+}
+
+.main-content {
+    flex: 1;
+    padding: 100px;
+    background-image: url(images/valace_bg.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+}
+
+.main-content h1 {
+    font-family: 'Khula-bold', sans-serif;
+    font-size: 50px;
+    color: #001B5E;
+    margin-bottom: 40px;
+    justify-self: center;
+}
+
+/* Media query for responsiveness */
+@media (max-width: 768px) {
+    .navbar_bottom {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .hide-on-mobile {
+        display: none;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+
+    .nav_links {
+        height: 0px;
+        flex-direction: column;
+        overflow: hidden;
+        width: 100%;
+        background: #FFFFFF;
+        position: absolute;
+        top: 90px; /* navbar_top + navbar_bottom height */
+        left: 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        transition: 0.2s ease-in-out
+    }
+
+    .nav_links.active {
+        padding: 10px 0;
+        height: 170px;
+    }
+
+    .nav_links li {
+        margin: 10px 0;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 480px) {
+	
+
+    .navbar_top {
+        font-size: 5px;
+    }
+    
+    .navbar_top i {
+        font-size: 10px;
+    }
+
+    .navbar_bottom {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .hide-on-mobile {
+        display: none;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+
+    .nav_links {
+        height: 0px;
+        flex-direction: column;
+        overflow: hidden;
+        width: 100%;
+        background: #FFFFFF;
+        position: absolute;
+        top: 90px; /* navbar_top + navbar_bottom height */
+        left: 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        transition: 0.2s ease-in-out
+    }
+
+    .nav_links.active {
+        padding: 10px 0;
+        height: 170px;
+    }
+
+    .nav_links li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .landing_page {
+        height: 60vh;
+    }
+    
+    .home1 {
+        height: 65vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .home1 h1 {
+        font-size: 45px;
+        margin-right: 10px;
+    }
+
+    .home1 h3 {
+        font-size: 20px;
+        margin-right: 20px;
+    }
+
+    .home2 {
+        height: 75vh;
+    }
+
+    .home2 h2 {
+        font-size: 45px;
+        padding-top: 50px;
+        line-height: 1;
+    }
+
+    .calendar-grid {
+        margin: 40px 200px 0 200px;
+        grid-template-columns: repeat(4, 240px);
+        grid-template-rows: repeat(4, 240px);
+    }
+
+    .calendar {
+        grid-template-columns: repeat(7, 1fr);
+        gap: 1px;
+        width: 90%;
+        max-width: 900px;
+        margin: 0 auto 15px auto;
+    }
+
+    .calendar div {
+        padding: 5px;
+        font-size: 8px;
+    }
+
+    .calendar .header {
+        font-size: 8px;
+    }
+
+    /* Table Adjustments */
+    table {
+        width: 90%;
+        max-width: 900px;
+        margin: 15px auto;
+        font-size: 8px;
+    }
+
+    th, td {
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    #eventTableContainer {
+        max-height: 200px;
+        width: 90%;
+        max-width: 900px;
+        margin: 10px auto;
+    }
+
+    #eventTableContainer p {
+        font-size: 10px;
+    }
+
+    #selectedDateLabel {
+        font-size: 10px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 10px auto;
+    }
+
+    .controls {
+        padding-top: 10px;
+        margin-bottom: 8px;
+    }
+
+    #monthSelect, #yearSelect {
+        font-size: 8px;
+        padding: 4px 8px;
+    }
+
+    .home3 {
+        background-size: cover;
+        height: 15vh;
+    }
+
+    .home4 {
+        background-size: cover;
+        height: 25vh;
+        display: flex;
+        align-items: end;
+        padding: 0 0 0;
+    }
+
+    .home4 .home4-btn {
+        background-color: #ffffff;
+        color: #00104A;
+        font-family: 'Khula-semi-bold';
+        font-size: 8px;
+        padding: 10px 30px;
+        border-radius: 5px;
+        margin-bottom: 5px;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .home5 {
+        background-size: cover;
+        height: 15vh;
+    }
+
+    .home5 h2 {
+        font-size: 20px;
+        color: #ffffff;
+        line-height: 1.2;
+        text-align: center;
+        font-weight: 800px;
+    }
+
+    .home5 p {
+        font-size: 8px;
+        color: #ffffff;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    a .home5-btn {
+        margin-top: 20px;
+        background-color: #ffffff;
+        font-size: 20px;
+        padding: 10px;
+        width: 100px;
+        text-align: center;
+        justify-self: center;
+        border-radius: 5px;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .home6 {
+        background-size: cover;
+        height: 15vh;
+    }
+    
+    .home6 .home6-btn {
+        background-color: #ffffff;
+        color: #00104A;
+        font-family: Khula_SemiBold;
+        font-size: 10px;
+        text-align: center;
+        padding: 10px 60px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease-in-out;
+    }
+    
+    .home6 h3 {
+        font-family: 'Khula-extrabold', sans-serif;
+        font-size: 20px;
+        text-align: center;
+        display: flex;
+        color: #ffffff;
+        background-color: #00104A;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    
+    .home7 {
+        background-size: cover;
+        height: 10vh;
+    }
+
+    .home7 .home7-btn {
+        background-color: #ffffff;
+        color: #00104A;
+        font-family: 'Khula-semi-bold';
+        font-size: 5px;
+        text-align: center;
+        padding: 5px 20px;
+        border-radius: 3px;
+        transition: background-color 0.3s ease-in-out;
+        margin-right: 95px;
+        margin-bottom: 5%;
+    }
+
+    .home8 {
+        background: url(images/bg.jpg) no-repeat center center;
+        background-size: cover;
+        height: 60vh;
+    }
+
+    .demoreel {
+        width: 300px !important;
+        height: 200px !important;
+        border-radius: 10px;
+    }
+
+    /* Ako Ay Valenzuelano */
+
+    .back-btn h3 {
+        padding: 95px 30px;
+        font-size: 5px;
+    }
+
+    .back-btn h3 a {
+        font-family: Khula;
+        font-size: 15px;
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    .cover-photo {
+        background: url(images/10_BATAYAN_NG_VALENZUELA.png) no-repeat center center;
+        background-size: cover;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ako-ay-valenzuelano {
+        height: 30vh;
+    }
+
+    .ako-ay-valenzuelano h1 {
+        font-family: Khula_ExtraBold;
+        font-size: 25px;
+        line-height: 1;
+        padding-top: 20px;
+    }
+
+    .ako-ay-valenzuelano p {
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 10px;
+        line-height: 1.4;
+        padding: 0 20px;
+    }
+
+    .akav-accordion {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .akav-header {
+        padding: 5px 10px;
+        background-color: #F2F7F8;
+        color: #00104A;
+        cursor: pointer;
+        font-family: Khula, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .akav-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        background: #ffffff;
+        padding: 0 5px;
+    }
+
+    .akav-content h3 {
+        display: flex;
+        font-size: 15px;
+        color: #00104A;
+        line-height: 1.5;
+        margin-bottom: 5px;
+        justify-content: center;
+    }
+
+    .akav-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        background: #ffffff;
+        padding: 0 15px;
+    }
+
+    .akav-content .sub-header {
+        font-size: 8px;
+        color: #00104A;
+        line-height: 1.5;
+        margin-bottom: 5px;
+        text-align: center;
+    }
+
+    .akav-content img {
+        display: flex;
+        justify-self: center;
+        width: 300px;
+    }
+
+    .sub-item1 {
+        height: 50vh;
+        display: flex;
+        background-color: #F2F7F8;
+    }
+
+    .sub-item2 {
+        height: 50vh;
+        display: flex;
+        background-color: #ffffff;
+    }
+
+    .sub-item-image1 img{
+        width: 200px;
+        display: flex;
+        align-self: center;
+    }
+
+    .sub-item-image2 img {
+        width: 200px;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .sub-item-statement1 {
+        justify-content: center;
+        align-self: center;
+        padding: 5px 25px;
+        width: 300px;
+    }
+
+    .sub-item-statement1 h3 {
+        text-align: left;
+        justify-self: start;
+    }
+
+    .sub-item-statement1 p {
+        justify-self: start;
+        text-align: left;
+        line-height: 10px;
+        font-size: 8px;
+        color: #00104A;
+        margin-bottom: 30px;
+    }
+    
+    .sub-item-statement2 p {
+        justify-self: start;
+        text-align: left;
+        line-height: 10px;
+        font-size: 8px;
+        color: #00104A;
+        margin-bottom: 30px;
+    }
+
+    .sub-item-statement1 a {
+        font-size: 8px;
+    }
+
+    .sub-item-statement2 a {
+        font-size: 8px;
+    }
+
+    .sub-item-statement2 a {
+        font-size: 8px;
+        display: flex;
+        justify-self: end;
+        color: #00104A;
+        text-decoration: underline;
+    }
+
+    .sub-item-statement1 a {
+        font-size: 8px;
+        color: #00104A;
+        text-decoration: underline;
+    }
+
+    .sub-item-statement2 {
+        justify-content: end;
+        align-self: center;
+        margin: 0 0 0 30px;
+    }
+
+    .sub-item-statement2 h3 {
+        text-align: right;
+        justify-self: end;
+    }
+
+    .sub-item-statement2 p {
+        text-align: right;
+        justify-self: end;
+    }
+
+    /* programs & services */
+    .programs_and_services_header {
+        padding: 100px 20% 0 20%;
+        text-align: center;
+    }
+
+    .programs_and_services_header h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 30px;
+        color: #00104A;
+    }
+
+    .programs_and_services_header p {
+        font-family: Khula;
+        font-size: 10px;
+        color: #00104A;
+    }
+
+    .programs_horizontal_scroll {
+        display: flex;
+    }
+
+    .programs_parent_container {
+        margin-top: 20px;
+        display: flex;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+    }
+
+    .programs_parent_container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .programs_container {
+        margin: 30px;
+        min-width: 30%;
+        text-align: center;
+        transition: 0.3s ease-in-out;
+    }
+
+    .programs_container img {
+        width: 100px;
+        border-radius: 5px;
+    }
+
+    .programs_container p {
+        font-size: 10px;
+        font-family: Kulim_Park;
+        color: #00104A;
+    }
+
+    .programs_container .program_title{
+        padding: 15px;
+        font-size: 15px;
+        font-family: Khula_Bold;
+        line-height: 1;
+        color: #00104A;
+    }
+
+    .scroll-btn {
+        font-size: 20px;
+        height: 350px;
+        color: #00104A;
+        background: none;
+        border: none;  
+        padding: 10px
+    }
+
+    .programs_container:hover {
+        transform: scale(1.05);
+    }
+
+    /* Programs & Services inner pages */
+    .main_page {
+        height: 60vh;
+        background-image: url(images/valace_bg.png);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .programs_back_button {
+        width: 50%;
+        padding: 100px 0 0 40px;
+    }
+
+    .programs_back_button a h1 {
+        color: #00104A;
+        font-size: 10px;
+        font-family: Khula;
+    }
+
+    .programs_page_content {
+        display: flex;
+    }
+
+    .page_col_1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .page_col_1 img {
+        max-width: 300px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .page_col_2 {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .page_col_2 h2 {
+        font-size: 10px;
+        font-family: Khula_ExtraBold;
+        color: #00104A80;
+        line-height: 1;
+    }
+
+    .page_col_2 h1 {
+        font-size: 20px;
+        font-family: Khula_ExtraBold;
+        color: #00104A;
+        line-height: 1;
+    }
+
+    .bullet {
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 5px;
+        height: 5px;
+        background-color: #00104A;
+        border-radius: 100px;
+    }
+
+    .inner_bullet {
+        height: 3px;
+        width: 3px;
+        background-color: #FFFFFF;
+        border-radius: 100px;
+    }
+
+    .programs_bullet {
+        display: flex;
+        align-items: center;
+        transition: 0.3s ease-in-out;
+    }
+
+    .programs_bullet:hover {
+        transform: scale(1.1);
+        .bullet {
+            background-color: #FFFFFF;
+        }
+        .inner_bullet {
+            background-color: #00104A;
+        }
+    }
+
+    .programs_bullet p {
+        font-size: 8px;
+        font-family: Kulim_Park;
+        color: #00104AB3;
+    }
+
+    /* type 1 paging */
+    .page_type1 {
+        display: flex;
+        height: 60vh;
+        background-color: #FFFFFF;
+    }
+
+    .type1_left_col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .type1_left_col img {
+        max-width: 300px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .type1_right_col {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-right: 10%;
+    }
+
+    .type1_right_col h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 15px;
+        color: #00104A;
+        padding-bottom: 20px;
+    }
+
+    .type1_right_col p {
+        font-size: 10px;
+        font-family: Kulim_Park;
+        line-height: 1.6;
+        color: #00104A;
+    }
+
+    .type1_right_col p  span {
+        font-family: Khula_Bold;
+    }
+
+    /* type 2 paging */
+    .page_type2 {
+        display: flex;
+        height: 60vh;
+        background-color: #F2F7F8;
+    }
+
+    .type2_right_col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .type2_right_col img {
+        max-width: 300px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .type2_left_col {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 10%;
+    }
+
+    .type2_left_col h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 15px;
+        color: #00104A;
+        padding-bottom: 20px;
+    }
+
+    .type2_left_col p {
+        font-size: 10px;
+        font-family: Kulim_Park;
+        line-height: 1.6;
+        color: #00104A;
+    }
+
+    .type2_left_col p  span {
+        font-family: Khula_Bold;
+    }
+
+    /* sister cities */
+    .sister_cities_header {
+        background-image: url(images/sister_cities_bg.png);
+        background-size: cover;
+        height: 150px;
+        text-align: center;
+    }
+
+    .sister_cities_header h3{
+        font-family: Khula_ExtraBold;
+        font-size: 30px;
+        color: #00104A;
+        line-height: 1;
+    }
+
+    .sister_cities_header .sister_cities_header_content {
+        padding: 0 15% 0 15%;
+        font-family: Khula_Bold;
+        font-size: 10px;
+        color: #00104A;
+    }
+
+    .sister_cities_back_button {
+        width: 100%;
+        padding: 120px 0 0 60px;
+        text-align: left;
+    }
+
+    .sister_cities_back_button a h1 {
+        color: #00104A;
+        font-size: 10px;
+        font-family: Khula;
+    }
+
+    .sister_cities_container {
+        min-height: 1000px;
+        height: auto;
+        background-image: url(images/valace_bg.png);
+        background-size: cover;
+        background-position: center;
+        padding-top: 50px;
+    }
+
+    .sister_cities_container_cards_parent {
+        padding: 0 4%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sister_cities_cards {
+        text-align: center;
+        width: 100px;
+        margin: 40px 35px;
+        font-family: Khula_Bold;
+        font-size: 10px;
+        color: #00104A;
+    }
+
+    .sister_cities_logos {
+        width: 100px;
+        height: 100px;
+        border-radius: 100%;
+        box-shadow: 4px 6px 10px 0px #00104A;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+
+    .sister_cities_logos img {
+        width: 100%;
+    }
+
+    .pagination_buttons {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .pagination_buttons .inactive_pagination_button {
+        height: 20px;
+        width: 20px;
+        margin: 10px;
+        padding: 10px;
+        font-size: 10px;
+        border: none;
+        border-radius: 10px;
+        background-color: #00104A80;
+        color: #FFFFFF;
+        transition: 0.3s ease-in-out;
+    }
+
+    .pagination_buttons button:hover {
+        transform: scale(1.3);
+    }
+
+    #active_pagination_button {
+        height: 20px;
+        width: 20px;
+        margin: 10px;
+        padding: 10px;
+        font-size: 10px;
+        border: none;
+        border-radius: 10px;
+        background-color: #00104A;
+        color: #FFFFFF;
+        transition: 0.3s ease-in-out;
+    }
+
+    /* About Us Section */
+    .about1 {
+        background: url(images/about-us-bg1.png) no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .about1 h2 {
+        font-family: Khula_ExtraBold;
+        font-size: 30px;
+        color: #00104A;
+        line-height: 0.7;
+        text-align: center;
+        font-weight: 800px;
+        padding-top: 100px;
+    }
+
+    .about-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+        padding: 50px 0 ;
+        font-family: 'Kulim Park';
+        color:#00104A;
+    }
+
+    .map {
+        flex: 0 1 50px;
+        position: relative;
+        box-shadow: #353535 0px 0px 20px;
+    }
+
+    .info {
+        flex: 0 1 0;
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .info h3 {
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 15px;
+        color: #00104AB3;
+        line-height: 1.2;
+        margin-bottom: 5px;
+    }
+
+    .info .highlight-about1 {
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 10px;
+        color: #00104A;
+        line-height: 1.2;
+        margin-bottom: 5px;
+    }
+
+    .closed {
+        color: #E10909;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 10px;
+    }
+
+    .contact-section {
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        font-family: 'Kulim Park', sans-serif;
+        color: #00104A;
+    }
+
+    .contact-left, .contact-right {
+        flex: 1;
+    }
+
+    .contact-left ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .contact-left li {
+        margin-bottom: 3px;
+        display: flex;
+        align-items: center;
+    }
+
+    .contact-left i, .contact-right i {
+        margin-right: 10px;
+        color: #001046;
+    }
+
+    .contact-right ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .contact-right li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+    }
+
+    .about-us-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-us-header {
+        background-color: #F2F7F8;
+        color: #00104A;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 15px;
+        padding: 10px 100px;
+        cursor:pointer;
+    }
+
+    .about-us-content ul{
+        padding: 10px 20px;
+    }
+
+    .about-us-content {
+        padding: 20px 10px 20px;
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 10px;
+        color: #00104A;
+        background-color: #ffffff;
+    }
+
+    .about-us-header {
+        background-color: #F2F7F8;
+        color: #00104A;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 10px;
+        padding: 10px 100px;
+        cursor: default;
+    }
+
+    .about-us-items {
+        margin-bottom: 25px;
+    }
+
+    .team {
+        background: url(images/meet-the-team.png) no-repeat center center;
+        background-size: cover;
+        height: 60vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .team .team-header h3{
+        font-size: 15px;
+        color: #00104AB9;
+        line-height: 1.2;
+        margin-bottom: 5px;
+        padding: 20px 0 0;
+        text-align: center;
+    }
+
+    .team .team-header h2 {
+        font-size: 20px;
+        color: #00104A;
+        line-height: 0.7;
+        text-align: center;
+        font-weight: 800px;
+        text-align: center;
+    }
+
+    .team .team-header img {
+        width: 300px;
+        height: 200px;
+        margin-top: 100px;
+        display: flex;
+        justify-self: center;
+        align-self: center;
+        border-radius: 5px;
+        box-shadow: #353535 0px 0px 20px;
+        transition: 0.3s transform;
+    }
+
+    .team .team-header img:hover {
+        transform: scale(1.01);
+    }
+
+    .about-container iframe {
+        width: 200px;
+        height: 200px;
+        border-radius: 5px;
+    }
+	
+	/* Facilities */
+	
+	.floors {
+		flex-wrap:wrap;
+	}
+	
+	.side_bar {
+		position: fixed;
+		height: 100vh;
+		width: 80px;
+		background-color: #00104A80;
+		color: #FFFFFF;
+		font-family: Kulim_Park;
+		font-size: 10px;
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+	}
+	.side_bar p {
+		padding-top: 30px;
+		color: #FFFFFF;
+	}
+	.buttons {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+	.button_outline {
+		width: 30px;
+		height: 30px;
+		background-color: #FFFFFF;
+		border-radius: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin: 10px;
+	}
+	.button_inner {
+		color: #FFFFFF;
+		width: 20px;
+		height: 20px;
+		background-color: #00104AB3;
+		border-radius: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+	.floor_directory_content {
+		margin-left: 115px;
+	}
+	.floors {
+		height: 100dvh;
+		display: flex;
+		justify-content: space-between;
+	}
+	.floor_directory_col1 {
+		flex-basis: 100%;
+		text-align: center;
+	}
+	.floor_directory_col1 p {
+		padding-top: 30px;
+		font-family: Khula;
+		font-size: 15px;
+		color: #00104A;
+		line-height: 1;
+	}
+	.floor_directory_col1 p span{
+		font-size: 130px;
+		font-family: Khula_Bold;
+		text-shadow: 6px 6px 0px #00104A80;
+		vertical-align: text-top;
+	}
+	.floor_directory_col2 {
+		flex-basis: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+		padding-top: 50px;
+	}
+	.floor_directory_col2 img {
+		width: 80%;
+	}
+	.accordion {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	.accordion_container{
+		width: 80%;
+		margin-bottom: 5px;
+		overflow: hidden;
+	}
+	.accordion_content img {
+		width: 100%;
+	}
+	.accordion_label {
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		background-color: #00104A1A;
+		border: none;
+		padding: 10px 15px;
+		font-size: 15px;
+		cursor: pointer;
+		outline: none;
+		color: #00104A;
+	}
+	.accordion_label_exit {
+		background-color: #E109094D;
+	}
+	.accordion_content {
+		max-height: 0;
+		overflow: hidden;
+		transition: max-height 0.3s ease;  
+	}
+
+    /* footer */
+    
+    .footer_logo img {
+        width: 75px;
+        display: flex;
+        justify-self: center;
+    }
+	
+	.footer_top {
+		flex-direction: column;
+	}
+
+    .footer_top h3 {
+        font-size: 10px;
+    }
+    .footer_top p {
+        font-size: 10px;
+    }
+    .footer_top span {
+        font-family: Khula_Bold;
+    }
+    .footer_col {
+        padding: 0 0 30px 10px;
+        margin: 5px;
+    }
+    .footer_bottom {
+        width: 100%;
+        background-color: #00104A;
+        color: #FFFFFF;
+        text-align: center;
+        font-family: Khula;
+        font-size: 10px;
+        padding: 10px;
+    }
+    
+}
+
+@media screen and (min-width: 1200px) and (max-width: 1550px){
+
+    .landing_page {
+        height: 100vh;
+    }
+    
+    .home1 {
+        height: 100vh;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+
+    .home1 h1 {
+        font-size: 95px;
+        margin-right: 50px;
+    }
+
+    .home1 h3 {
+        font-size:35px;
+        margin-right: 50px;
+    }
+
+    .home2 {
+        height: 100vh;
+    }
+
+    .home2 h2 {
+        font-size: 95px;
+        padding-top: 50px;
+        line-height: 1;
+    }
+
+    .calendar-grid {
+        margin: 100px 350px 0 350px;
+        grid-template-columns: repeat(4, 240px);
+        grid-template-rows: repeat(4, 240px);
+    }
+
+    .calendar {
+        grid-template-columns: repeat(7, 1fr);
+        gap: 1px;
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto 15px auto;
+    }
+
+    .calendar div {
+        padding: 5px;
+        font-size: 15px;
+    }
+
+    .calendar .header {
+        font-size: 20px;
+    }
+
+    /* Table Adjustments */
+    table {
+        width: 90%;
+        max-width: 900px;
+        margin: 15px auto;
+        font-size: 8px;
+    }
+
+    th, td {
+        padding: 5px;
+        font-size: 20px;
+    }
+
+    #eventTableContainer {
+        max-height: 200px;
+        width: 90%;
+        max-width: 900px;
+        margin: 10px auto;
+    }
+
+    #eventTableContainer p {
+        font-size: 20px;
+    }
+
+    #selectedDateLabel {
+        font-size: 20px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 10px auto;
+    }
+
+    .controls {
+        padding-top: 10px;
+        margin-bottom: 8px;
+    }
+
+    #monthSelect, #yearSelect {
+        font-size: 15px;
+        padding: 4px 8px;
+    }
+
+    .home3 {
+        background-size: cover;
+        height: 65vh;
+    }
+
+    .home4 {
+        background-size: cover;
+        height: 120vh;
+        display: flex;
+        align-items: end;
+        padding: 0 0 100px;
+    }
+
+    .home4 .home4-btn {
+        background-color: #ffffff;
+        color: #00104A;
+        font-family: Khula_SemiBold;
+        font-size: 20px;
+        padding: 10px 30px;
+        border-radius: 5px;
+        margin-bottom: 5px;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .home5 {
+        background-size: cover;
+        height: 45vh;
+    }
+
+    .home5 h2 {
+        font-size: 90px;
+        color: #ffffff;
+        line-height: 1.2;
+        text-align: center;
+        font-family: Khula_ExtraBold;
+        font-weight: 800px;
+    }
+
+    .home5 p {
+        font-size: 20px;
+        color: #ffffff;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    a .home5-btn {
+        margin-top: 20px;
+        background-color: #ffffff;
+        font-size: 20px;
+        padding: 10px;
+        width: 500px;
+        text-align: center;
+        justify-self: center;
+        border-radius: 5px;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .home6 {
+        background-size: cover;
+        height: 100vh;
+    }
+    
+    .home7 {
+        background-size: cover;
+        height: 50vh;
+    }
+
+    .home7 .home7-btn {
+        background-color: #ffffff;
+        color: #00104A;
+        font-family: Khula_SemiBold;
+        font-size: 20px;
+        text-align: center;
+        padding: 5px 30px;
+        border-radius: 10px;
+        transition: background-color 0.3s ease-in-out;
+        margin-right: 487px;
+        margin-bottom: 10%;
+    }
+
+    .home8 {
+        background: url(images/bg.jpg) no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+    }
+
+    .demoreel-container iframe {
+        width:905px;
+        height: 510px;
+    }
+
+    /* Ako Ay Valenzuelano */
+
+    .back-btn h3 {
+        padding: 95px 30px;
+        font-size: 5px;
+    }
+
+    .back-btn h3 a {
+        font-family: Khula;
+        font-size: 32px;
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    .cover-photo {
+        background: url(images/10_BATAYAN_NG_VALENZUELA.png) no-repeat center center;
+        background-size: cover;
+        height: 120vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ako-ay-valenzuelano {
+        height: 30vh;
+    }
+
+    .ako-ay-valenzuelano h1 {
+        font-family: Khula_ExtraBold;
+        font-size: 50px;
+        line-height: 1;
+        padding-top: 20px;
+    }
+
+    .ako-ay-valenzuelano p {
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 20px;
+        line-height: 1.4;
+        padding: 0 20px;
+    }
+
+    .akav-accordion {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .akav-header {
+        padding: 5px 50px;
+        background-color: #F2F7F8;
+        color: #00104A;
+        cursor: pointer;
+        font-family: Khula, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .akav-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        background: #ffffff;
+        padding: 0 5px;
+    }
+
+    .akav-content h3 {
+        display: flex;
+        font-size: 30px;
+        color: #00104A;
+        line-height: 1.5;
+        margin-bottom: 5px;
+        justify-content: center;
+    }
+
+    .akav-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        background: #ffffff;
+        padding: 0 15px;
+    }
+
+    .akav-content .sub-header {
+        font-size: 20px;
+        color: #00104A;
+        line-height: 1.5;
+        margin-bottom: 5px;
+        text-align: center;
+    }
+
+    .akav-content img {
+        display: flex;
+        justify-self: center;
+        width: 500px;
+    }
+
+    .sub-item1 {
+        height: 75vh;
+        display: flex;
+        background-color: #F2F7F8;
+    }
+
+    .sub-item2 {
+        height: 75vh;
+        display: flex;
+        background-color: #ffffff;
+    }
+
+    .sub-item-image1 img{
+        width: 500px;
+        display: flex;
+        align-self: center;
+    }
+
+    .sub-item-image2 img {
+        width: 500px;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        max-height: 70vh;
+    }
+
+    .sub-item-statement1 {
+        justify-content: center;
+        align-self: center;
+        padding: 5px 25px;
+        width: 500px;
+    }
+
+    .sub-item-statement1 h3 {
+        text-align: left;
+        justify-self: start;
+    }
+
+    .sub-item-statement1 p {
+        justify-self: start;
+        text-align: left;
+        line-height: 25px;
+        font-size: 20px;
+        color: #00104A;
+        margin-bottom: 30px;
+    }
+    
+    .sub-item-statement2 p {
+        justify-self: start;
+        text-align: left;
+        line-height: 25px;
+        font-size: 20px;
+        color: #00104A;
+        margin-bottom: 30px;
+    }
+
+    .sub-item-statement1 a {
+        font-size: 8px;
+    }
+
+    .sub-item-statement2 a {
+        font-size: 8px;
+    }
+
+    .sub-item-statement2 a {
+        font-size: 25px;
+        display: flex;
+        justify-self: end;
+        color: #00104A;
+        text-decoration: underline;
+    }
+
+    .sub-item-statement1 a {
+        font-size: 25px;
+        color: #00104A;
+        text-decoration: underline;
+    }
+
+    .sub-item-statement2 {
+        justify-content: end;
+        align-self: center;
+        margin: 0 0 0 30px;
+    }
+
+    .sub-item-statement2 h3 {
+        text-align: right;
+        justify-self: end;
+    }
+
+    .sub-item-statement2 p {
+        text-align: right;
+        justify-self: end;
+    }
+
+    /* programs & services */
+    .programs_and_services_header {
+        padding: 100px 10% 0 10%;
+        text-align: center;
+    }
+
+    .programs_and_services_header h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 50px;
+        color: #00104A;
+    }
+
+    .programs_and_services_header p {
+        font-family: Khula;
+        font-size: 25px;
+        color: #00104A;
+    }
+
+    .programs_horizontal_scroll {
+        display: flex;
+    }
+
+    .programs_parent_container {
+        margin-top: 20px;
+        display: flex;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+    }
+
+    .programs_parent_container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .programs_container {
+        margin: 10px;
+        min-width: 23%;
+        text-align: center;
+        transition: 0.3s ease-in-out;
+    }
+
+    .programs_container img {
+        width: 300px;
+        border-radius: 10px;
+    }
+
+    .programs_container p {
+        font-size: 20px;
+        font-family: Kulim_Park;
+        color: #00104A;
+    }
+
+    .programs_container .program_title{
+        padding: 15px;
+        font-size: 30px;
+        font-family: Khula_Bold;
+        line-height: 1;
+        color: #00104A;
+    }
+
+    .scroll-btn {
+        font-size: 50px;
+        height: 350px;
+        color: #00104A;
+        background: none;
+        border: none;  
+        padding: 10px
+    }
+
+    .programs_container:hover {
+        transform: scale(1.03);
+    }
+
+    /* Programs & Services inner pages */
+    .main_page {
+        height: 100vh;
+        background-image: url(images/valace_bg.png);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .programs_back_button {
+        width: 100%;
+        padding: 100px 0 0 40px;
+    }
+
+    .programs_back_button a h1 {
+        color: #00104A;
+        font-size: 40px;
+        font-family: Khula;
+    }
+
+    .programs_page_content {
+        display: flex;
+    }
+
+    .page_col_1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .page_col_1 img {
+        max-width: 450px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .page_col_2 {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .page_col_2 h2 {
+        font-size: 10px;
+        font-family: Khula_ExtraBold;
+        color: #00104A80;
+        line-height: 1;
+    }
+
+    .page_col_2 h1 {
+        font-size: 50px;
+        font-family: Khula_ExtraBold;
+        color: #00104A;
+        line-height: 1;
+    }
+
+    .bullet {
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 15px;
+        height: 15px;
+        background-color: #00104A;
+        border-radius: 100%;
+    }
+
+    .inner_bullet {
+        height: 10px;
+        width: 10px;
+        background-color: #FFFFFF;
+        border-radius: 100%;
+    }
+
+    .programs_bullet {
+        display: flex;
+        align-items: center;
+        transition: 0.3s ease-in-out;
+    }
+
+    .programs_bullet:hover {
+        transform: scale(1.1);
+        .bullet {
+            background-color: #FFFFFF;
+        }
+        .inner_bullet {
+            background-color: #00104A;
+        }
+    }
+
+    .programs_bullet p {
+        font-size: 25px;
+        font-family: Kulim_Park;
+        color: #00104AB3;
+    }
+
+    /* type 1 paging */
+    .page_type1 {
+        display: flex;
+        height: 100vh;
+        background-color: #FFFFFF;
+    }
+
+    .type1_left_col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .type1_left_col img {
+        max-width: 450px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .type1_right_col {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-right: 10%;
+    }
+
+    .type1_right_col h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 35px;
+        color: #00104A;
+        padding-bottom: 20px;
+    }
+
+    .type1_right_col p {
+        font-size: 20px;
+        font-family: Kulim_Park;
+        line-height: 1.6;
+        color: #00104A;
+    }
+
+    .type1_right_col p  span {
+        font-family: Khula_Bold;
+    }
+
+    /* type 2 paging */
+    .page_type2 {
+        display: flex;
+        height: 100vh;
+        background-color: #F2F7F8;
+    }
+
+    .type2_right_col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-basis: 50%;
+    }
+
+    .type2_right_col img {
+        max-width: 450px;
+        width: 70%;
+        border-radius: 5px;
+    }
+
+    .type2_left_col {
+        flex-basis: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 10%;
+    }
+
+    .type2_left_col h3 {
+        font-family: Khula_ExtraBold;
+        font-size: 35px;
+        color: #00104A;
+        padding-bottom: 20px;
+    }
+
+    .type2_left_col p {
+        font-size: 20px;
+        font-family: Kulim_Park;
+        line-height: 1.6;
+        color: #00104A;
+    }
+
+    .type2_left_col p  span {
+        font-family: Khula_Bold;
+    }
+
+    /* sister cities */
+    .sister_cities_header {
+        background-image: url(images/sister_cities_bg.png);
+        background-size: cover;
+        height: 300px;
+        text-align: center;
+    }
+
+    .sister_cities_header h3{
+        font-family: Khula_ExtraBold;
+        font-size: 50px;
+        color: #00104A;
+        line-height: 1;
+    }
+
+    .sister_cities_header .sister_cities_header_content {
+        padding: 0 15% 0 15%;
+        font-family: Khula_Bold;
+        font-size: 20px;
+        color: #00104A;
+    }
+
+    .sister_cities_back_button {
+        width: 100%;
+        padding: 120px 0 0 60px;
+        text-align: left;
+    }
+
+    .sister_cities_back_button a h1 {
+        color: #00104A;
+        font-size: 30px;
+        font-family: Khula;
+    }
+
+    .sister_cities_container {
+        min-height: 1000px;
+        height: auto;
+        background-image: url(images/valace_bg.png);
+        background-size: cover;
+        background-position: center;
+        padding-top: 50px;
+    }
+
+    .sister_cities_container_cards_parent {
+        padding: 0 4%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sister_cities_cards {
+        text-align: center;
+        width: 220px;
+        margin: 40px 35px;
+        font-family: Khula_Bold;
+        font-size: 20px;
+        color: #00104A;
+    }
+
+    .sister_cities_logos {
+        width: 200px;
+        height: 200px;
+        border-radius: 100%;
+        box-shadow: 4px 6px 10px 0px #00104A;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+
+    .sister_cities_logos img {
+        width: 100%;
+    }
+
+    .pagination_buttons {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .pagination_buttons .inactive_pagination_button {
+        height: 20px;
+        width: 20px;
+        margin: 20px;
+        padding: 20px;
+        font-size: 20px;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;
+        background-color: #00104A80;
+        color: #FFFFFF;
+        transition: 0.3s ease-in-out;
+    }
+
+    .pagination_buttons button:hover {
+        transform: scale(1.3);
+    }
+
+    #active_pagination_button {
+        height: 20px;
+        width: 20px;
+        margin: 20px;
+        padding: 20px;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: none;
+        border-radius: 5px;
+        background-color: #00104A;
+        color: #FFFFFF;
+        transition: 0.3s ease-in-out;
+    }
+
+    /* About Us Section */
+    .about1 {
+        background: url(images/about-us-bg1.png) no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .about1 h2 {
+        font-family: Khula_ExtraBold;
+        font-size: 50px;
+        color: #00104A;
+        line-height: 0.7;
+        text-align: center;
+        font-weight: 800px;
+        padding-top: 100px;
+    }
+
+    .about-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+        padding: 100px 0 ;
+        font-family: 'Kulim Park';
+        color:#00104A;
+    }
+
+    .map {
+        flex: 1 1 200px;
+        position: relative;
+        box-shadow: #353535 0px 0px 20px;
+    }
+    
+    .map iframe {
+        width: 500px;
+        height: 500px;
+    }
+
+    .info {
+        flex: 0 1 0;
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .info h3 {
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 25px;
+        color: #00104AB3;
+        line-height: 1.2;
+        margin-bottom: 5px;
+    }
+
+    .info .highlight-about1 {
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 20px;
+        color: #00104A;
+        line-height: 1.2;
+        margin-bottom: 5px;
+    }
+
+    .closed {
+        color: #E10909;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 20px;
+    }
+
+    .contact-section {
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        font-family: 'Kulim Park', sans-serif;
+        color: #00104A;
+    }
+
+    .contact-left, .contact-right {
+        flex: 1;
+    }
+
+    .contact-left ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .contact-left li {
+        margin-bottom: 3px;
+        display: flex;
+        align-items: center;
+    }
+
+    .contact-left i, .contact-right i {
+        margin-right: 10px;
+        color: #001046;
+    }
+
+    .contact-right ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .contact-right li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+    }
+
+    .about-us-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-us-header {
+        background-color: #F2F7F8;
+        color: #00104A;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 20px;
+        padding: 10px 100px;
+        cursor:pointer;
+    }
+
+    .about-us-content ul{
+        padding: 10px 20px;
+    }
+
+    .about-us-content {
+        padding: 20px 30px 20px;
+        font-family: 'Kulim Park', sans-serif;
+        font-size: 15px;
+        color: #00104A;
+        background-color: #ffffff;
+    }
+
+    .about-us-header {
+        background-color: #F2F7F8;
+        color: #00104A;
+        font-family: 'Khula-bold', sans-serif;
+        font-size: 20px;
+        padding: 10px 100px;
+        cursor: default;
+    }
+
+    .about-us-items {
+        margin-bottom: 25px;
+    }
+
+    .team {
+        background: url(images/meet-the-team.png) no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .team .team-header h3{
+        font-size: 50px;
+        color: #00104AB9;
+        line-height: 1.2;
+        margin-bottom: 5px;
+        padding: 20px 0 0;
+        text-align: center;
+    }
+
+    .team .team-header h2 {
+        font-size: 30px;
+        color: #00104A;
+        line-height: 0.7;
+        text-align: center;
+        font-weight: 800px;
+        text-align: center;
+    }
+
+    .team .team-header img {
+        width: 700px;
+        height: 400px;
+        margin-top: 100px;
+        display: flex;
+        justify-self: center;
+        align-self: center;
+        border-radius: 5px;
+        box-shadow: #353535 0px 0px 20px;
+        transition: 0.3s transform;
+    }
+
+    .team .team-header img:hover {
+        transform: scale(1.01);
+    }
+
+    .about-container iframe {
+        width: 200px;
+        height: 200px;
+        border-radius: 5px;
+    }
+	
+	/* Facilities */
+	
+	.floors {
+		flex-wrap:wrap;
+	}
+	
+	.side_bar {
+		position: fixed;
+		height: 100vh;
+		width: 80px;
+		background-color: #00104A80;
+		color: #FFFFFF;
+		font-family: Kulim_Park;
+		font-size: 10px;
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+	}
+	.side_bar p {
+		padding-top: 30px;
+		color: #FFFFFF;
+	}
+	.buttons {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+	.button_outline {
+		width: 30px;
+		height: 30px;
+		background-color: #FFFFFF;
+		border-radius: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin: 10px;
+	}
+	.button_inner {
+		color: #FFFFFF;
+		width: 20px;
+		height: 20px;
+		background-color: #00104AB3;
+		border-radius: 100%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+	.floor_directory_content {
+		margin-left: 115px;
+	}
+	.floors {
+		height: 125dvh;
+		display: flex;
+		justify-content: space-between;
+	}
+	.floor_directory_col1 {
+		flex-basis: 35%;
+		text-align: center;
+	}
+	.floor_directory_col1 p {
+		padding-top: 30px;
+		font-family: Khula;
+		font-size: 15px;
+		color: #00104A;
+		line-height: 1;
+	}
+	.floor_directory_col1 p span{
+		font-size: 130px;
+		font-family: Khula_Bold;
+		text-shadow: 6px 6px 0px #00104A80;
+		vertical-align: text-top;
+	}
+	.floor_directory_col2 {
+		flex-basis: 65%;
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+		padding-top: 50px;
+	}
+	.floor_directory_col2 img {
+		width: 80%;
+	}
+	.accordion {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	.accordion_container{
+		width: 80%;
+		margin-bottom: 5px;
+		overflow: hidden;
+	}
+	.accordion_content img {
+		width: 100%;
+	}
+	.accordion_label {
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		background-color: #00104A1A;
+		border: none;
+		padding: 10px 15px;
+		font-size: 15px;
+		cursor: pointer;
+		outline: none;
+		color: #00104A;
+	}
+	.accordion_label_exit {
+		background-color: #E109094D;
+	}
+	.accordion_content {
+		max-height: 0;
+		overflow: hidden;
+		transition: max-height 0.3s ease;  
+	}
+}
+
+
+/* modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+}
+
+.close:hover {
+    color: black;
+}
+
+.event-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0;
+    padding: 10px;
+    width: 100%;
+}
+
+.event-poster img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.event-item h4 {
+    font-size: 25px;
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+    margin: 10px 0;
+}
+
+.event-item p {
+    font-size: 20px;
+    font-family: Khula;
+    color: #00104A;
+}
+.modal-content h2 {
+    font-size: 30px;
+}
+.event-details {
+    margin: 20px;
+}
+.event-poster {
+    width: 150px;
+    height: 150px;
+}
+
+/* calendar of activites table */
+.event-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    width: 100%;
+}
+table, th, td {
+        border: none;
+        outline: none;
+    }
+table {
+    width: 100%;
+}
+
+.event-row {
+    border-radius: 30px;
+    border: 2px solid #00104A;
+}
+
+tr {
+    padding: 10px 20px;
+}
+th {
+    text-align: left;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+.action_buttons {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.btn-view {
+    background-color: #f4c542;
+}
+
+.btn-edit {
+    background-color: #28a745;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+}
+.action_label {
+    display: flex;
+    justify-content: center;
+}
+.add-btn {
+    margin-top: 20px;
+    background-color: #001f5b;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+}
+
+/* Edit Modal *
+/* Modal Styles */
+#eventModal.modal,
+#editEventModal.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+    padding: 20px;
+}
+
+#eventModal .modal-content,
+#editEventModal .modal-content {
+    background-color: #ffffff;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 12px;
+    position: relative;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+}
+
+/* Custom scrollbar styling */
+#eventModal .modal-content::-webkit-scrollbar,
+#editEventModal .modal-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+#eventModal .modal-content::-webkit-scrollbar-track,
+#editEventModal .modal-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+#eventModal .modal-content::-webkit-scrollbar-thumb,
+#editEventModal .modal-content::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+#eventModal .modal-content::-webkit-scrollbar-thumb:hover,
+#editEventModal .modal-content::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+
+.close:hover {
+    color: black;
+}
+
+.event-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-save, .btn-cancel {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-save {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-cancel {
+    background-color: #f44336;
+    color: white;
+}
+
+
+/* added css modals backend */
+#eventModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+
+#editEventModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+#editEventModal .modal-content label {
+    font-family: Khula_Bold;
+    color: #00104A;
+}
+
+#editEventModal .modal-content input {
+    font-family: Khula;
+    color: #00104A;
+}
+
+#editEventModal .modal-content button {
+    font-family: Khula;
+    color: #ffffff;
+}
+
+/* add event modal added css */
+#addEventModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+
+#addEventModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+#addEventModal .modal-content label {
+    font-family: Khula_Bold;
+    color: #00104A;
+}
+
+#addEventModal .modal-content input {
+    font-family: Khula;
+    color: #00104A;
+}
+
+#addEventModal .modal-content button {
+    font-family: Khula;
+    color: #ffffff;
+}
+
+/* added css modals backend for account management */
+#userModal h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+#userModal h4 {
+    font-family: Khula_Bold;
+    color: #00104A;
+}
+#userModal p {
+    font-family: Khula;
+    color: #00104A;
+}
+
+#editUserModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+
+#editUserModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+#editUserModal .modal-content label {
+    font-family: Khula_Bold;
+    color: #00104A;
+}
+
+#editUserModal .modal-content input {
+    font-family: Khula;
+    color: #00104A;
+}
+
+#editUserModal .modal-content button {
+    font-family: Khula;
+    color: #ffffff;
+}
+
+
+#addUserModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+
+#addUserModal .modal-content h2 {
+    font-family: Khula_ExtraBold;
+    color: #00104A;
+}
+#addUserModal .modal-content label {
+    font-family: Khula_Bold;
+    color: #00104A;
+}
+
+#addUserModal .modal-content input {
+    font-family: Khula;
+    color: #00104A;
+}
+
+#addUserModal .modal-content button {
+    font-family: Khula;
+    color: #ffffff;
+}
+
